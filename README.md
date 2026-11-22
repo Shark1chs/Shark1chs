@@ -2,7 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0D1117,50:166534,100:22C55E&height=200&section=header&text=Shark1ch&fontSize=80&fontColor=FFFFFF&animation=scaleIn&fontAlignY=45"/>
 </p>
 
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=800&color=4ADE80&center=true&vCenter=true&width=500&lines=Fullstack+Developer;LLM+%26+Backend" />
 </p>
